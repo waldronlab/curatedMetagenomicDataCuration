@@ -53,6 +53,7 @@ f8ed40e6-d08f-5c9e-8996-b3cfca0197a7,KaurK_2020,PRJNA531203,31,31,sra_meta,CMD,T
 fb86a243-538c-57f3-aff4-60006d60a58e,KeohaneDM_2020,PRJEB36820,117,117,ncbi,CMD,TRUE,TRUE,Healthy,feces,Ireland,IlluminaHiSeq,32632193,,,,,117,117,KeohaneDM_2020,processed,1.00,BioProject unresolved
 86e21018-6e64-5680-ac20-412b5876f7c3,KieserS_2018,PRJNA363003,27,27,ncbi,CMD,TRUE,TRUE,Healthy;Diarrhea,feces,Bangladesh,IlluminaHiSeq,29786169,,,,,27,27,KieserS_2018,processed,1.00,BioProject unresolved
 d5f3ad0d-575c-50b2-99c3-bcfd55ef8ade,KosticAD_2015,PRJNA231909,120,524,ncbi,CMD,TRUE,TRUE,Healthy;Type 1 Diabetes Mellitus,feces,Finland;Estonia,IlluminaHiSeq,25662751,,,,,120,524,KosticAD_2015,processed,4.37,BioProject unresolved
+8ba1a022-b43b-58ac-a471-ea9ddd0956fc,KrogMC_2022,PRJEB37731,3672,3672,ncbi,CMD,TRUE,TRUE,Healthy,vagina;oral cavity;feces;rectum,Denmark,DNBSEQ;IlluminaMiSeq;IlluminaNextSeq,35553675,,,,,0,0,,not_processed,1.00,
 8e4967e9-f08b-5854-9f43-fa095d59d704,LassalleF_2017,PRJEB14383,23,23,sra_meta,CMD,TRUE,TRUE,Healthy,oral cavity,Philippines,IlluminaHiSeq,29165844,,,,,23,23,LassalleF_2017,processed,1.00,
 cd0fe17c-23b6-58a7-a14c-20e823cfad73,LeChatelierE_2013,PRJEB1220,292,607,ncbi,CMD,TRUE,TRUE,Healthy,feces,Denmark,IlluminaHiSeq,23985870,,,,,287,607,LeChatelierE_2013;LeChatelierE_2013;NielsenHB_2014,processed,2.08,BioProject unresolved
 b9f24044-ee47-5ee6-98d2-5f0a6112e825,LeeKA_2022,PRJEB43119,165,165,sra_meta,CMD,TRUE,TRUE,Melanoma;Colitis,feces,Spain;United Kingdom;Netherlands,IlluminaNovaSeq,35228751,,,,,165,165,LeeKA_2022,processed,1.00,
