@@ -1,20 +1,20 @@
 {
   "status": "FAIL",
   "summary": {
-    "total_files": 150,
-    "total_errors": 9,
-    "total_warnings": 182,
-    "files_with_issues": 25
+    "total_files": 151,
+    "total_errors": 10,
+    "total_warnings": 375,
+    "files_with_issues": 26
   },
   "stats": {
-    "total_studies": 150,
-    "total_samples": 35220,
+    "total_studies": 151,
+    "total_samples": 38892,
     "distributions": {
       "age_group": {
         "top": [
           {
             "name": "Adult",
-            "count": 21987
+            "count": 24090
           },
           {
             "name": "Elderly",
@@ -42,29 +42,33 @@
           }
         ],
         "total_distinct": 7,
-        "total_count": 33314
+        "total_count": 35417
       },
       "body_site": {
         "top": [
           {
             "name": "feces",
-            "count": 32711
+            "count": 33185
+          },
+          {
+            "name": "vagina",
+            "count": 3025
           },
           {
             "name": "oral cavity",
-            "count": 1242
+            "count": 1708
           },
           {
             "name": "skin epidermis",
             "count": 504
           },
           {
-            "name": "vagina",
-            "count": 446
-          },
-          {
             "name": "stool",
             "count": 216
+          },
+          {
+            "name": "rectum",
+            "count": 153
           },
           {
             "name": "nasal cavity",
@@ -75,14 +79,14 @@
             "count": 8
           }
         ],
-        "total_distinct": 7,
-        "total_count": 35220
+        "total_distinct": 8,
+        "total_count": 38892
       },
       "published_year": {
         "top": [
           {
             "name": "2022",
-            "count": 6256
+            "count": 9928
           },
           {
             "name": "2016",
@@ -122,13 +126,17 @@
           }
         ],
         "total_distinct": 15,
-        "total_count": 28935
+        "total_count": 32607
       },
       "country": {
         "top": [
           {
             "name": "United States",
             "count": 8430
+          },
+          {
+            "name": "Denmark",
+            "count": 5177
           },
           {
             "name": "United Kingdom",
@@ -141,10 +149,6 @@
           {
             "name": "Netherlands",
             "count": 2091
-          },
-          {
-            "name": "Denmark",
-            "count": 1505
           },
           {
             "name": "Japan",
@@ -168,7 +172,7 @@
           }
         ],
         "total_distinct": 77,
-        "total_count": 35005
+        "total_count": 38677
       },
       "ancestry": {
         "top": [
@@ -204,7 +208,7 @@
         "top": [
           {
             "name": "Healthy",
-            "count": 18808
+            "count": 22480
           },
           {
             "name": "Inflammatory Bowel Disease",
@@ -244,13 +248,13 @@
           }
         ],
         "total_distinct": 147,
-        "total_count": 39700
+        "total_count": 43372
       },
       "sex": {
         "top": [
           {
             "name": "Female",
-            "count": 15982
+            "count": 19654
           },
           {
             "name": "Male",
@@ -270,17 +274,17 @@
           }
         ],
         "total_distinct": 5,
-        "total_count": 31624
+        "total_count": 35296
       }
     }
   },
   "metadata": {
-    "timestamp": "2026-11-01T02:44:11Z",
+    "timestamp": "2026-12-23T11:59:53Z",
     "trigger": "push",
     "branch": "master",
     "schema_commit": "c5f2be08e8c8d482b9d74c3c74527cd591e24026",
     "schema_commit_short": "c5f2be0",
-    "run_id": "41266298071"
+    "run_id": "51325474473"
   },
   "studies_with_issues": [
     {
@@ -431,6 +435,210 @@
       "errors": [],
       "warnings": [
         "Field 'hla': 'HLA-DQA1*02:01 protein complex' is not a recognized term for this ontology-backed field (15 rows)."
+      ]
+    },
+    {
+      "name": "KrogMC_2022",
+      "file": "inst/curated//KrogMC_2022/KrogMC_2022_sample.tsv",
+      "rows": 3672,
+      "cols": 46,
+      "errors": [
+        "Columns not covered by schema: disease__ontology_term_id"
+      ],
+      "warnings": [
+        "Field 'subject_id' has 117 values not matching pattern:  [0-9a-zA-Z]\\S+",
+        "Field 'body_site' has 153 invalid values: rectum. Allowed values: feces, oral cavity, skin epidermis, vagina, nasal cavity, milk",
+        "Field 'dna_extraction_kit' has 2103 invalid values: . Allowed values: Qiagen, Gnome, MoBio, MPBio, NorgenBiotek, Illuminakit, Maxwell_LEV, PSP_Spin_Stool, Tiangen, PowerSoil, Chemagen, other, PowerSoilPro, ZR_Fecal_DNA_MiniPrep, KAMA_Hyper_Prep, thermo_fisher, QIAamp",
+        "Field 'age_group' has 1569 invalid values: . Allowed values: Newborn, Infant, Child, Adolescent, Adult, Elderly",
+        "Field 'age_unit' has 1569 invalid values: . Allowed values: Day, Week, Month, Year",
+        "Field 'body_site_details': 'gut' is a recognized ontology synonym, not the preferred label; replace it with the full preferred term (474 rows).",
+        "Field 'body_site_details': 'mid fornix' is not a recognized term for this ontology-backed field (2103 rows).",
+        "Field 'body_site_details': 'vaginal mucus' is not a recognized term for this ontology-backed field (2103 rows).",
+        "Field 'disease_details': 'Thyroidectomy' is not a recognized term for this ontology-backed field (24 rows).",
+        "Field 'obgyn_birth_control' has 1569 invalid values: . Allowed values: Yes, No",
+        "Field 'obgyn_pregnancy' has 1887 invalid values: . Allowed values: Pregnant, Not Pregnant",
+        "Field 'smoker' row 1371 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1372 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1373 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1374 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1375 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1376 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1377 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1378 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1379 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1380 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1381 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1382 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1383 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1384 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1385 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1386 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1387 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1388 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1389 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1390 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1391 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1392 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1393 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1394 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1395 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1396 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1397 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1398 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1403 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1404 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1405 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1406 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1407 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1408 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1409 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1410 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1411 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1412 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1413 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1414 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1415 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1416 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1417 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1418 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1419 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1420 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1421 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1422 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1423 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1424 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1425 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1426 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1427 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1428 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1429 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1430 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1431 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1432 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1433 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1434 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1435 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1436 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1437 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1438 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1439 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1440 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1441 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1470 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1471 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1472 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1473 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1474 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1475 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1476 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1477 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1478 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1479 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1480 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1481 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1482 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1483 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1484 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1485 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1486 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1487 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1488 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1489 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1490 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1491 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1492 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1493 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1494 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1495 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1496 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1497 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1498 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1499 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1500 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1501 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1502 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1503 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1504 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1505 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1506 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1507 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1508 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1616 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1617 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1618 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1619 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1620 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1621 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1622 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1623 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1624 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1625 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1626 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1627 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1628 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1629 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1630 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1631 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1632 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1633 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1634 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1635 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1636 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1637 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1638 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1639 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1640 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1641 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1642 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1643 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1644 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1645 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1646 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1647 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1648 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1649 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1650 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1651 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1659 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1660 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1661 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1662 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1663 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1664 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1665 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1666 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1667 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1668 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1669 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1670 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1671 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1672 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1673 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1674 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1675 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1676 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1677 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1678 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1679 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1680 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1681 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1682 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1683 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1684 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1685 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1686 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1687 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1688 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1689 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1690 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1691 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1692 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1693 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1694 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'smoker' row 1695 has invalid values: smoker (finding). Allowed values: Smoker (finding), Non-smoker (finding), Ex-smoker (finding), Never smoked tobacco (finding)",
+        "Field 'subcohort' has 2962 values not matching pattern:  [0-9a-zA-Z]\\S+",
+        "Field 'treatment': 'Antihypertensive Agents' is not a recognized term for this ontology-backed field (10 rows).",
+        "Field 'treatment': 'Cannabis sativa' is a recognized ontology synonym, not the preferred label; replace it with the full preferred term (149 rows)."
       ]
     },
     {
